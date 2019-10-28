@@ -1,0 +1,1 @@
+See file "GlobularCluster.pdf" to read the article.
